@@ -21,9 +21,11 @@
 </head>
 
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="glow glow-red" aria-hidden="true"></div>
-  <div class="glow glow-gold" aria-hidden="true"></div>
+  <div class="atmosphere" aria-hidden="true">
+    <div class="noise"></div>
+    <div class="glow glow-red"></div>
+    <div class="glow glow-gold"></div>
+  </div>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -315,21 +317,26 @@
 
         <form id="registrationForm" class="form-card reveal">
           <div class="form-grid">
-            <label>Full name <span>*</span>
+            <label>
+              <span class="field-label">Full name <span class="req" aria-hidden="true">*</span></span>
               <input name="fullName" type="text" placeholder="Your name" maxlength="80" required autocomplete="name">
             </label>
-            <label>Email address <span>*</span>
+            <label>
+              <span class="field-label">Email address <span class="req" aria-hidden="true">*</span></span>
               <input name="email" type="email" placeholder="you@example.com" maxlength="120" required
                 autocomplete="email">
             </label>
-            <label>YouTube channel name <small>(optional)</small>
+            <label>
+              <span class="field-label">YouTube channel name <small>(optional)</small></span>
               <input name="channelName" type="text" placeholder="Your channel name" maxlength="100">
             </label>
-            <label>YouTube channel URL <small>(optional)</small>
+            <label>
+              <span class="field-label">YouTube channel URL <small>(optional)</small></span>
               <input name="channelUrl" type="text" inputmode="url" autocomplete="url"
                 placeholder="https://youtube.com/@yourchannel" maxlength="250">
             </label>
-            <label>Country <small>(optional)</small>
+            <label>
+              <span class="field-label">Country <small>(optional)</small></span>
               <select name="country">
                 <option value="">Select your country</option>
                 <option>Bangladesh</option>
@@ -342,13 +349,16 @@
                 <option>Other</option>
               </select>
             </label>
-            <label>Discord username <small>(optional)</small>
+            <label>
+              <span class="field-label">Discord username <small>(optional)</small></span>
               <input name="discord" type="text" placeholder="username" maxlength="80">
             </label>
           </div>
 
           <div class="upload-area">
-            <label for="proof" class="upload-label">Subscription screenshot <span>*</span></label>
+            <label for="proof" class="upload-label">
+              <span class="field-label">Subscription screenshot <span class="req" aria-hidden="true">*</span></span>
+            </label>
             <label class="upload-box" for="proof">
               <span class="upload-icon" aria-hidden="true">＋</span>
               <strong id="fileName">Upload your screenshot</strong>
