@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description"
+    content="Join BeastArena. Submit your YouTube subscription details to participate in upcoming community gaming challenges.">
+  <title>BeastArena — Join the Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header wrap">
+    <a class="brand" href="#home" aria-label="BeastArena home"><span class="brand-mark">B</span><span>BEAST<span
+          class="accent">ARENA</span></span></a>
+    <a class="header-link" href="#how">How it works <span>↗</span></a>
+  </header>
+  <main id="home" class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> THE COMMUNITY CHALLENGE STARTS HERE</div>
+      <h1>ENTER THE <span>ARENA.</span><br>MAKE YOUR MOVE.</h1>
+      <p class="hero-copy">Join the BeastArena community. Subscribe to our YouTube channel and submit your details to
+        get considered for upcoming subscriber challenges.</p>
+      <a class="primary-cta" href="#register">JOIN THE ARENA <span>↓</span></a>
+      <div class="hero-stats">
+        <div><strong>01</strong><span>SUBMIT DETAILS</span></div><i></i>
+        <div><strong>02</strong><span>WE VERIFY</span></div><i></i>
+        <div><strong>03</strong><span>STAY READY</span></div>
+      </div>
+    </section>
+    <section class="register-section" id="register">
+      <div class="section-heading">
+        <div class="eyebrow">OFFICIAL COMMUNITY REGISTRATION</div>
+        <h2>PLAYER <span>REGISTRATION</span></h2>
+        <p>Fill in the details below. Our team will manually review your submission.</p>
+      </div>
+      <form id="registrationForm" class="form-card">
+        <div class="form-grid">
+          <label>Full name <span>*</span><input name="fullName" type="text" placeholder="Your name" maxlength="80"
+              required></label>
+          <label>Email address <span>*</span><input name="email" type="email" placeholder="you@example.com"
+              maxlength="120" required></label>
+          <label>YouTube channel name <small>(optional)</small><input name="channelName" type="text"
+              placeholder="Your channel name" maxlength="100"></label>
+          <label>YouTube channel URL <small>(optional)</small><input name="channelUrl" type="text"
+              inputmode="url" autocomplete="url" placeholder="https://youtube.com/@yourchannel"
+              maxlength="250"></label>
+          <label>Country <small>(optional)</small><select name="country">
+              <option value="">Select your country</option>
+              <option>Bangladesh</option>
+              <option>India</option>
+              <option>Pakistan</option>
+              <option>Nepal</option>
+              <option>Sri Lanka</option>
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Other</option>
+            </select></label>
+          <label>Discord username <small>(optional)</small><input name="discord" type="text" placeholder="username"
+              maxlength="80"></label>
+        </div>
+        <div class="upload-area"><label for="proof" class="upload-label">SUBSCRIPTION SCREENSHOT
+            <span>*</span></label><label class="upload-box" for="proof"><span class="upload-icon">＋</span><strong
+              id="fileName">Upload your screenshot</strong><small>PNG, JPG or WEBP · Maximum 4 MB</small><input
+              id="proof" name="proof" type="file" accept="image/png,image/jpeg,image/webp" required></label>
+          <p class="hint">Make sure your YouTube channel name and subscription status are visible. Do not upload
+            passwords or OTPs.</p>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" required><span>I confirm that the information is
+            correct and agree to the <a href="#privacy">privacy notice</a>.</span></label>
+        <button class="submit-btn" type="submit" id="submitBtn">SUBMIT REGISTRATION <span>→</span></button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        <p class="secure-note">Your information is used only for BeastArena community registration and verification.</p>
+      </form>
+    </section>
+    <section class="how-section" id="how">
+      <div class="section-heading">
+        <div class="eyebrow">SIMPLE. FAIR. COMMUNITY-DRIVEN.</div>
+        <h2>HOW IT <span>WORKS</span></h2>
+      </div>
+      <div class="steps">
+        <article><b>01</b>
+          <h3>Subscribe</h3>
+          <p>Subscribe to the official BeastArena YouTube channel.</p>
+        </article>
+        <article><b>02</b>
+          <h3>Register</h3>
+          <p>Submit your details and a screenshot showing your subscription.</p>
+        </article>
+        <article><b>03</b>
+          <h3>Get verified</h3>
+          <p>Our team manually reviews submissions. Keep an eye on your email.</p>
+        </article>
+      </div>
+    </section>
+    <section class="privacy" id="privacy">
+      <h3>Privacy notice</h3>
+      <p>We collect the information you submit to manage community registrations and verify subscription evidence.
+        Screenshots are stored in a private Google Drive folder and registration details in a restricted Google Sheet.
+        Do not submit passwords, verification codes, or other sensitive account information. You can request correction
+        or deletion by contacting the website owner.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#home"><span class="brand-mark">B</span><span>BEAST<span
+          class="accent">ARENA</span></span></a><span>© <span id="year"></span> BeastArena. Play beyond limits.</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+
+</html>
