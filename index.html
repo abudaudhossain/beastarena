@@ -4,115 +4,480 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090711">
+  <meta name="theme-color" content="#09080D">
   <meta name="description"
-    content="Join BeastArena. Submit your YouTube subscription details to participate in upcoming community gaming challenges.">
-  <title>BeastArena — Join the Arena</title>
+    content="BeastArena — a secret online mystery competition. 50 contestants. 5 teams. ৳50,000 prize pool. Official reveal coming soon. Register now.">
+  <meta property="og:title" content="BeastArena — The Mystery Challenge">
+  <meta property="og:description"
+    content="50 selected contestants. 5 competing teams. One champion. ৳50,000 prize pool. Online competition. Official reveal TBA.">
+  <meta property="og:type" content="website">
+  <title>BeastArena — The Mystery Challenge</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <header class="site-header wrap">
-    <a class="brand" href="#home" aria-label="BeastArena home"><span class="brand-mark">B</span><span>BEAST<span
-          class="accent">ARENA</span></span></a>
-    <a class="header-link" href="#how">How it works <span>↗</span></a>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="glow glow-red" aria-hidden="true"></div>
+  <div class="glow glow-gold" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="BeastArena home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-text">BEAST<span class="accent">ARENA</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#challenge">Challenge</a>
+        <a href="#stats">Stats</a>
+        <a href="#enter">How to Enter</a>
+        <a href="#teams">Teams</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#register">Register</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile" hidden>
+      <a href="#challenge">Challenge</a>
+      <a href="#stats">Stats</a>
+      <a href="#enter">How to Enter</a>
+      <a href="#teams">Teams</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#register">Register</a>
+    </nav>
   </header>
-  <main id="home" class="wrap">
-    <section class="hero">
-      <div class="eyebrow"><span class="pulse"></span> THE COMMUNITY CHALLENGE STARTS HERE</div>
-      <h1>ENTER THE <span>ARENA.</span><br>MAKE YOUR MOVE.</h1>
-      <p class="hero-copy">Join the BeastArena community. Subscribe to our YouTube channel and submit your details to
-        get considered for upcoming subscriber challenges.</p>
-      <a class="primary-cta" href="#register">JOIN THE ARENA <span>↓</span></a>
-      <div class="hero-stats">
-        <div><strong>01</strong><span>SUBMIT DETAILS</span></div><i></i>
-        <div><strong>02</strong><span>WE VERIFY</span></div><i></i>
-        <div><strong>03</strong><span>STAY READY</span></div>
+
+  <main id="home">
+    <!-- 1. Cinematic Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage" aria-hidden="true">
+        <div class="hero-beam"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-vignette"></div>
       </div>
-    </section>
-    <section class="register-section" id="register">
-      <div class="section-heading">
-        <div class="eyebrow">OFFICIAL COMMUNITY REGISTRATION</div>
-        <h2>PLAYER <span>REGISTRATION</span></h2>
-        <p>Fill in the details below. Our team will manually review your submission.</p>
-      </div>
-      <form id="registrationForm" class="form-card">
-        <div class="form-grid">
-          <label>Full name <span>*</span><input name="fullName" type="text" placeholder="Your name" maxlength="80"
-              required></label>
-          <label>Email address <span>*</span><input name="email" type="email" placeholder="you@example.com"
-              maxlength="120" required></label>
-          <label>YouTube channel name <small>(optional)</small><input name="channelName" type="text"
-              placeholder="Your channel name" maxlength="100"></label>
-          <label>YouTube channel URL <small>(optional)</small><input name="channelUrl" type="text"
-              inputmode="url" autocomplete="url" placeholder="https://youtube.com/@yourchannel"
-              maxlength="250"></label>
-          <label>Country <small>(optional)</small><select name="country">
-              <option value="">Select your country</option>
-              <option>Bangladesh</option>
-              <option>India</option>
-              <option>Pakistan</option>
-              <option>Nepal</option>
-              <option>Sri Lanka</option>
-              <option>United States</option>
-              <option>United Kingdom</option>
-              <option>Other</option>
-            </select></label>
-          <label>Discord username <small>(optional)</small><input name="discord" type="text" placeholder="username"
-              maxlength="80"></label>
+
+      <div class="wrap hero-content">
+        <p class="live-pill reveal"><span class="pulse"></span> Registration open · Online competition</p>
+        <p class="brand-hero reveal">BEAST<span class="accent">ARENA</span></p>
+        <h1 id="hero-title" class="reveal">THE MYSTERY<br><span>CHALLENGE</span></h1>
+        <p class="hero-copy reveal">
+          A secret online competition is coming. Fifty contestants. Five teams.
+          One champion. The game stays classified until the official reveal.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#register">Register Now <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#challenge">Explore the Arena</a>
         </div>
-        <div class="upload-area"><label for="proof" class="upload-label">SUBSCRIPTION SCREENSHOT
-            <span>*</span></label><label class="upload-box" for="proof"><span class="upload-icon">＋</span><strong
-              id="fileName">Upload your screenshot</strong><small>PNG, JPG or WEBP · Maximum 4 MB</small><input
-              id="proof" name="proof" type="file" accept="image/png,image/jpeg,image/webp" required></label>
-          <p class="hint">Make sure your YouTube channel name and subscription status are visible. Do not upload
-            passwords or OTPs.</p>
+      </div>
+    </section>
+
+    <!-- 2. The Big Challenge -->
+    <section class="section challenge-section" id="challenge" aria-labelledby="challenge-title">
+      <div class="wrap narrow">
+        <p class="eyebrow reveal">The Big Challenge</p>
+        <h2 id="challenge-title" class="reveal">A mysterious online competition is forming.</h2>
+        <p class="section-lead reveal">
+          BeastArena is preparing a large-scale challenge experience inspired by
+          high-stakes competition shows. The exact game, challenge types, and
+          competition mechanics remain undisclosed until the official reveal.
+        </p>
+        <p class="section-lead muted reveal">
+          What you know now: the stage is online, the field is limited, and only
+          the selected will compete.
+        </p>
+        <div class="classified-strip reveal" aria-hidden="true">
+          <span>GAME LOCKED</span>
+          <span>•</span>
+          <span>CHALLENGE CLASSIFIED</span>
+          <span>•</span>
+          <span>REVEAL PENDING</span>
         </div>
-        <label class="consent"><input type="checkbox" name="consent" required><span>I confirm that the information is
-            correct and agree to the <a href="#privacy">privacy notice</a>.</span></label>
-        <button class="submit-btn" type="submit" id="submitBtn">SUBMIT REGISTRATION <span>→</span></button>
-        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
-        <p class="secure-note">Your information is used only for BeastArena community registration and verification.</p>
-      </form>
-    </section>
-    <section class="how-section" id="how">
-      <div class="section-heading">
-        <div class="eyebrow">SIMPLE. FAIR. COMMUNITY-DRIVEN.</div>
-        <h2>HOW IT <span>WORKS</span></h2>
-      </div>
-      <div class="steps">
-        <article><b>01</b>
-          <h3>Subscribe</h3>
-          <p>Subscribe to the official BeastArena YouTube channel.</p>
-        </article>
-        <article><b>02</b>
-          <h3>Register</h3>
-          <p>Submit your details and a screenshot showing your subscription.</p>
-        </article>
-        <article><b>03</b>
-          <h3>Get verified</h3>
-          <p>Our team manually reviews submissions. Keep an eye on your email.</p>
-        </article>
       </div>
     </section>
-    <section class="privacy" id="privacy">
+
+    <!-- 3. Event Statistics -->
+    <section class="section stats-section" id="stats" aria-labelledby="stats-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Event Snapshot</p>
+          <h2 id="stats-title">The numbers behind the mystery</h2>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-block reveal">
+            <p class="stat-value"><span class="counter" data-target="50">0</span></p>
+            <p class="stat-label">Selected Contestants</p>
+            <p class="stat-note">Limited field. Manual selection after verification.</p>
+          </article>
+          <article class="stat-block reveal">
+            <p class="stat-value"><span class="counter" data-target="5">0</span></p>
+            <p class="stat-label">Competing Teams</p>
+            <p class="stat-note">Five teams start. Only one person wins.</p>
+          </article>
+          <article class="stat-block reveal accent-gold">
+            <p class="stat-value">৳<span class="counter" data-target="50000" data-format="comma">0</span></p>
+            <p class="stat-label">Total Prize Pool</p>
+            <p class="stat-note">Full distribution announced after the reveal.</p>
+          </article>
+        </div>
+
+        <div class="mid-cta reveal">
+          <a class="btn btn-primary" href="#register">Secure Your Spot</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Grand Prize -->
+    <section class="section prize-section" id="prize" aria-labelledby="prize-title">
+      <div class="wrap prize-layout">
+        <div class="prize-visual reveal" aria-hidden="true">
+          <svg class="trophy" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="goldGrad" x1="40" y1="20" x2="160" y2="200" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F7D978" />
+                <stop offset="0.45" stop-color="#F2BD4D" />
+                <stop offset="1" stop-color="#C48A1C" />
+              </linearGradient>
+              <linearGradient id="cupShade" x1="100" y1="40" x2="100" y2="150" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFE7A3" />
+                <stop offset="1" stop-color="#E0A52A" />
+              </linearGradient>
+            </defs>
+            <path d="M48 52h104v18c0 42-28 72-52 72S48 112 48 70V52Z" fill="url(#cupShade)" />
+            <path d="M48 52c-22 8-34 28-34 52 0 18 10 32 28 38" stroke="url(#goldGrad)" stroke-width="10"
+              stroke-linecap="round" />
+            <path d="M152 52c22 8 34 28 34 52 0 18-10 32-28 38" stroke="url(#goldGrad)" stroke-width="10"
+              stroke-linecap="round" />
+            <rect x="86" y="142" width="28" height="28" rx="4" fill="url(#goldGrad)" />
+            <rect x="58" y="170" width="84" height="16" rx="4" fill="url(#goldGrad)" />
+            <rect x="48" y="186" width="104" height="22" rx="6" fill="#F2BD4D" />
+            <circle cx="100" cy="88" r="18" fill="#09080D" opacity=".18" />
+            <path d="M100 74v28M86 88h28" stroke="#09080D" stroke-width="4" stroke-linecap="round" opacity=".35" />
+          </svg>
+        </div>
+
+        <div class="prize-copy">
+          <p class="eyebrow reveal">Grand Prize</p>
+          <h2 id="prize-title" class="reveal">৳50,000 on the line.</h2>
+          <p class="section-lead reveal">
+            A total prize pool of fifty thousand taka awaits the competition.
+            Exact prize distribution will be announced later — after the
+            official reveal of the game.
+          </p>
+          <ul class="prize-points reveal">
+            <li>One champion takes the win</li>
+            <li>Team structure shapes the journey</li>
+            <li>Distribution details released with the reveal</li>
+          </ul>
+          <a class="btn btn-gold reveal" href="#register">Enter for a Chance</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How to Enter -->
+    <section class="section enter-section" id="enter" aria-labelledby="enter-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How to Enter</p>
+          <h2 id="enter-title">Four steps to the arena</h2>
+          <p class="section-lead">
+            Subscription verification is required. Upload a clear screenshot
+            showing your YouTube channel name and subscription status.
+          </p>
+        </div>
+
+        <ol class="steps-track">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Subscribe</h3>
+            <p>Subscribe to the official BeastArena YouTube channel.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">02</span>
+            <h3>Register</h3>
+            <p>Submit your details and subscription screenshot on this page.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">03</span>
+            <h3>Get Verified</h3>
+            <p>Our team manually reviews every submission. Watch your email.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">04</span>
+            <h3>Wait for Selection</h3>
+            <p>Fifty contestants will be selected. Stay ready for the reveal.</p>
+          </li>
+        </ol>
+
+        <div class="mid-cta reveal">
+          <a class="btn btn-primary" href="#register">Start Registration</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Five Teams -->
+    <section class="section teams-section" id="teams" aria-labelledby="teams-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Five Teams</p>
+          <h2 id="teams-title">The field divides. The winner stands alone.</h2>
+          <p class="section-lead">
+            Fifty contestants form five teams of ten. Challenge details stay
+            classified. Team identities are placeholders until the official reveal.
+          </p>
+        </div>
+
+        <div class="teams-grid">
+          <article class="team-card team-alpha reveal">
+            <span class="team-code">TEAM 01</span>
+            <h3>Alpha</h3>
+            <p>10 contestants</p>
+            <span class="team-lock">Challenge sealed</span>
+          </article>
+          <article class="team-card team-bravo reveal">
+            <span class="team-code">TEAM 02</span>
+            <h3>Bravo</h3>
+            <p>10 contestants</p>
+            <span class="team-lock">Challenge sealed</span>
+          </article>
+          <article class="team-card team-delta reveal">
+            <span class="team-code">TEAM 03</span>
+            <h3>Delta</h3>
+            <p>10 contestants</p>
+            <span class="team-lock">Challenge sealed</span>
+          </article>
+          <article class="team-card team-echo reveal">
+            <span class="team-code">TEAM 04</span>
+            <h3>Echo</h3>
+            <p>10 contestants</p>
+            <span class="team-lock">Challenge sealed</span>
+          </article>
+          <article class="team-card team-omega reveal">
+            <span class="team-code">TEAM 05</span>
+            <h3>Omega</h3>
+            <p>10 contestants</p>
+            <span class="team-lock">Challenge sealed</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Mystery Reveal -->
+    <section class="section reveal-section" id="mystery" aria-labelledby="mystery-title">
+      <div class="wrap narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Mystery Reveal</p>
+          <h2 id="mystery-title">Everything else stays classified.</h2>
+        </div>
+
+        <div class="classified-board">
+          <div class="classified-row reveal">
+            <span class="classified-key">Game</span>
+            <span class="classified-val">Classified</span>
+          </div>
+          <div class="classified-row reveal">
+            <span class="classified-key">Challenge</span>
+            <span class="classified-val">Classified</span>
+          </div>
+          <div class="classified-row reveal">
+            <span class="classified-key">Official Reveal</span>
+            <span class="classified-val gold">To Be Announced</span>
+          </div>
+        </div>
+
+        <p class="section-lead center reveal">
+          No fake countdowns. No invented dates. When the reveal is ready,
+          BeastArena will announce it officially.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. Registration -->
+    <section class="section register-section" id="register" aria-labelledby="register-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Official Registration</p>
+          <h2 id="register-title">Claim your place in the arena</h2>
+          <p class="section-lead">
+            Registration is currently open. Complete the form below and upload
+            a subscription screenshot for manual verification.
+          </p>
+        </div>
+
+        <form id="registrationForm" class="form-card reveal">
+          <div class="form-grid">
+            <label>Full name <span>*</span>
+              <input name="fullName" type="text" placeholder="Your name" maxlength="80" required autocomplete="name">
+            </label>
+            <label>Email address <span>*</span>
+              <input name="email" type="email" placeholder="you@example.com" maxlength="120" required
+                autocomplete="email">
+            </label>
+            <label>YouTube channel name <small>(optional)</small>
+              <input name="channelName" type="text" placeholder="Your channel name" maxlength="100">
+            </label>
+            <label>YouTube channel URL <small>(optional)</small>
+              <input name="channelUrl" type="text" inputmode="url" autocomplete="url"
+                placeholder="https://youtube.com/@yourchannel" maxlength="250">
+            </label>
+            <label>Country <small>(optional)</small>
+              <select name="country">
+                <option value="">Select your country</option>
+                <option>Bangladesh</option>
+                <option>India</option>
+                <option>Pakistan</option>
+                <option>Nepal</option>
+                <option>Sri Lanka</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Discord username <small>(optional)</small>
+              <input name="discord" type="text" placeholder="username" maxlength="80">
+            </label>
+          </div>
+
+          <div class="upload-area">
+            <label for="proof" class="upload-label">Subscription screenshot <span>*</span></label>
+            <label class="upload-box" for="proof">
+              <span class="upload-icon" aria-hidden="true">＋</span>
+              <strong id="fileName">Upload your screenshot</strong>
+              <small>PNG, JPG or WEBP · Maximum 4 MB</small>
+              <input id="proof" name="proof" type="file" accept="image/png,image/jpeg,image/webp" required>
+            </label>
+            <p class="hint">
+              Make sure your YouTube channel name and subscription status are visible.
+              Do not upload passwords or OTPs.
+            </p>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>I confirm that the information is correct and agree to the <a href="#privacy">privacy notice</a>.</span>
+          </label>
+
+          <button class="submit-btn" type="submit" id="submitBtn">SUBMIT REGISTRATION <span>→</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+          <p class="secure-note">
+            Your information is used only for BeastArena community registration and verification.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Clear answers. No hype.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>What is BeastArena?</summary>
+            <p>
+              BeastArena is preparing a secret online mystery competition.
+              Fifty contestants will be selected, split into five teams, with
+              a ৳50,000 total prize pool. Game and challenge details remain
+              classified until the official reveal.
+            </p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Is this an online competition?</summary>
+            <p>
+              Yes. Participation is online. You do not need to travel to a
+              physical venue to register or compete once selected.
+            </p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Do I need to subscribe?</summary>
+            <p>
+              Yes. Subscribe to the official BeastArena YouTube channel and
+              upload a clear screenshot showing your channel name and
+              subscription status. Verification is manual.
+            </p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>How does registration work?</summary>
+            <p>
+              Fill out the form on this page, upload your subscription
+              screenshot, and submit. Our team reviews each entry. Selected
+              contestants will be contacted by email.
+            </p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What is the prize pool?</summary>
+            <p>
+              The total prize pool is ৳50,000. Exact prize distribution will
+              be announced later, after the official reveal.
+            </p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>When is the official reveal?</summary>
+            <p>
+              To Be Announced. BeastArena will publish the reveal date
+              officially — there is no placeholder countdown.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Final CTA -->
+    <section class="section final-cta" aria-labelledby="final-title">
+      <div class="wrap narrow center">
+        <p class="brand-hero compact reveal">BEAST<span class="accent">ARENA</span></p>
+        <h2 id="final-title" class="reveal">The arena is forming. Are you in?</h2>
+        <p class="section-lead reveal">
+          Fifty spots. Five teams. One winner. Registration is open now.
+        </p>
+        <a class="btn btn-primary reveal" href="#register">Register Now</a>
+      </div>
+    </section>
+
+    <section class="privacy wrap" id="privacy">
       <h3>Privacy notice</h3>
-      <p>We collect the information you submit to manage community registrations and verify subscription evidence.
-        Screenshots are stored in a private Google Drive folder and registration details in a restricted Google Sheet.
-        Do not submit passwords, verification codes, or other sensitive account information. You can request correction
-        or deletion by contacting the website owner.</p>
+      <p>
+        We collect the information you submit to manage community registrations
+        and verify subscription evidence. Screenshots are stored in a private
+        Google Drive folder and registration details in a restricted Google Sheet.
+        Do not submit passwords, verification codes, or other sensitive account
+        information. You can request correction or deletion by contacting the
+        website owner.
+      </p>
     </section>
   </main>
-  <footer class="wrap footer"><a class="brand" href="#home"><span class="brand-mark">B</span><span>BEAST<span
-          class="accent">ARENA</span></span></a><span>© <span id="year"></span> BeastArena. Play beyond limits.</span>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-text">BEAST<span class="accent">ARENA</span></span>
+      </a>
+      <div class="footer-meta">
+        <p>Online mystery competition · Official reveal TBA</p>
+        <p>© <span id="year"></span> BeastArena. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#challenge">Challenge</a>
+        <a href="#register">Register</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+    </div>
   </footer>
+
   <script src="app.js"></script>
 </body>
 
